@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atıktan Sanata</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Roboto', Arial, sans-serif;
+      background: #ffe4ec;
+      color: #a86e7a;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      color: #f48fb1;
+      font-size: 3em;
+      text-align: center;
+      margin-bottom: 30px;
+      letter-spacing: 1px;
+    }
+    h2 {
+      font-family: 'Montserrat', sans-serif;
+      color: #e75480;
+      font-size: 2em;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    p {
+      font-family: 'Roboto', Arial, sans-serif;
+      color: #b88c9e;
+      font-size: 1.15em;
+      text-align: center;
+      line-height: 1.7;
+    }
+    .highlight {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      color: #e75480;
+      font-size: 1.25em;
+    }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap: 32px;
+      justify-items: center;
+    }
+    .team-member {
+      text-align: center;
+    }
+    .team-member img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 2px 8px #f48fb1;
+    }
+    .team-member h3 {
+      margin: 14px 0 6px 0;
+      color: #e75480;
+      font-family: 'Montserrat',sans-serif;
+      font-size: 1.15em;
+    }
+    .team-member div {
+      color: #a86e7a;
+      font-size: 1em;
+    }
+    .faq-list > div {
+      margin-bottom: 28px;
+    }
+    .contact-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 32px;
+      justify-content: center;
+      align-items: center;
+    }
+    .contact-info {
+      min-width: 260px;
+      max-width: 400px;
+    }
+    .process-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .process-step {
+      background: #fff0f6;
+      border-radius: 14px;
+      box-shadow: 0 2px 12px #f48fb1;
+      padding: 24px;
+    }
+    @media (max-width: 900px) {
+      .contact-flex { flex-direction: column; gap: 20px; }
+      .team-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 style="font-family:'Playfair Display',serif; color:#e75480; font-size:3em; text-align:center; margin-bottom:32px; letter-spacing:1px;">İsrafı Dokuyoruz.</h1>
+<p style="font-family:'Montserrat',sans-serif; color:#e75480; font-size:1.25em; text-align:center; font-weight:500; margin-bottom:32px; margin-top:-16px;">
+  ATIKTAN SANATA DÖNÜŞÜM: Her yıl çöpe giden binlerce ton tekstil atığını, yüksek kaliteli, yeni ürünlere dönüştürüyoruz. Sadece tasarlamıyor, israfı sıfırlayarak gezegenimizin kaynaklarını koruyoruz. Tarzınızdan ödün vermeden, döngüsel ekonominin bir parçası olun.
+</p>
+<section style="background:#fff; border-radius:16px; box-shadow:0 2px 12px rgba(231,84,128,0.07); padding:24px 18px; margin-bottom:32px;">
+  <h2>Hakkımızda</h2>
+  <div style="display:flex; flex-wrap:wrap; align-items:center; gap:36px;">
+    <img src='https://images.unsplash.com/photo-1520880867055-1e30d1cb001c?auto=format&fit=crop&w=300&q=80' alt='Hakkımızda' style='width:160px; height:160px; border-radius:50%; object-fit:cover; box-shadow:0 2px 12px #f48fb1; border:6px solid #ffe4ec;'>
+    <div style='max-width:500px;'>
+      <p style='text-align:left; font-size:1.13em; color:#a86e7a; margin-top:0;'>
+        <span class="highlight">Atıktan Sanata</span> ekibi olarak, tekstil atıklarını değerli ve sürdürülebilir ürünlere dönüştürmek için çalışıyoruz. Yenilikçi teknolojiler ve çevre dostu yaklaşımlarımızla, hem doğayı koruyor hem de topluma fayda sağlıyoruz.<br><br>
+        Kurumsal vizyonumuz; israfı önlemek, kaynakları verimli kullanmak ve döngüsel ekonomiye katkı sunmaktır. Güçlü ekibimizle, tekstil sektöründe fark yaratmaya devam ediyoruz.
+      </p>
+    </div>
+  </div>
+</section>
+<section style="background:#fff; border-radius:18px; box-shadow:0 4px 24px rgba(231,84,128,0.07); margin:40px 0; padding:36px 24px;">
+  <h2>Dönüşüm Süreci</h2>
+  <div class="process-grid">
+    <div class="process-step">
+      <h3>Adım 1: Atık Analizi ve Toplama</h3>
+      <p>Müşterinin atık türü, miktarı ve lif bileşimi analiz edilir. Hızlı ve çevre dostu toplama lojistiği ile atıklar güvenle tesislerimize ulaştırılır.</p>
+    </div>
+    <div class="process-step">
+      <h3>Adım 2: Ayıklama ve Hazırlık</h3>
+      <p>Renk ve malzeme türüne göre titiz ayıklama ve parçalama süreci uygulanır. <span style="font-weight:bold; color:#e75480;">Kimyasal kullanmıyoruz, mekanik dönüşüm</span> ile çevreyi koruyoruz.</p>
+    </div>
+    <div class="process-step">
+      <h3>Adım 3: İnovatif Üretim</h3>
+      <p>Atık lifler yeniden eğrilerek (rejenere edilerek) dayanıklı ipliklere veya kumaşlara dönüştürülür. Yüksek kalite ve sürdürülebilirlik bir arada.</p>
+    </div>
+    <div class="process-step">
+      <h3>Adım 4: Teslimat ve Sertifikasyon</h3>
+      <p>Yeni ürünler müşteriye teslim edilir ve çevresel etki raporu sunulur: Tasarruf edilen su, enerji ve azaltılan karbon emisyonu verileriyle şeffaf bir dönüşüm.</p>
+    </div>
+  </div>
+</section>
+<section style="background:#fff0f6; border-radius:18px; box-shadow:0 4px 24px rgba(231,84,128,0.07); margin:40px 0; padding:36px 24px;">
+  <h2 style="color:#e75480; font-family:'Montserrat',sans-serif; text-align:center; margin-bottom:18px;">Farkındalık Anketi</h2>
+  <form style="max-width:600px; margin:0 auto;">
+    <ol style="padding-left:20px;">
+      <li style="margin-bottom:18px;">Evde tekstil atıklarını ayrı topluyor musunuz?<br>
+        <label><input type="radio" name="q1" value="evet"> Evet</label>
+        <label style="margin-left:16px;"><input type="radio" name="q1" value="hayir"> Hayır</label>
+      </li>
+      <li style="margin-bottom:18px;">Kullanmadığınız giysileri bağışlıyor musunuz?<br>
+        <label><input type="radio" name="q2" value="evet"> Evet</label>
+        <label style="margin-left:16px;"><input type="radio" name="q2" value="hayir"> Hayır</label>
+      </li>
+      <li style="margin-bottom:18px;">Tekstil ürünlerini satın alırken geri dönüştürülmüş malzeme tercih ediyor musunuz?<br>
+        <label><input type="radio" name="q3" value="evet"> Evet</label>
+        <label style="margin-left:16px;"><input type="radio" name="q3" value="hayir"> Hayır</label>
+      </li>
+      <li style="margin-bottom:18px;">Kıyafetlerinizi tamir ederek tekrar kullanıyor musunuz?<br>
+        <label><input type="radio" name="q4" value="evet"> Evet</label>
+        <label style="margin-left:16px;"><input type="radio" name="q4" value="hayir"> Hayır</label>
+      </li>
+      <li style="margin-bottom:18px;">Tekstil alışverişlerinizde ihtiyaç fazlası almamaya dikkat ediyor musunuz?<br>
+        <label><input type="radio" name="q5" value="evet"> Evet</label>
+        <label style="margin-left:16px;"><input type="radio" name="q5" value="hayir"> Hayır</label>
+      </li>
+      <li style="margin-bottom:18px;">Kullanmadığınız tekstil ürünlerini geri dönüşüm kutusuna atıyor musunuz?<br>
+        <label><input type="radio" name="q6" value="evet"> Evet</label>
+        <label style="margin-left:16px;"><input type="radio" name="q6" value="hayir"> Hayır</label>
+      </li>
+      <li style="margin-bottom:18px;">Tekstil ürünlerinin üretiminde su ve enerji tasarrufu önemli mi?<br>
+        <label><input type="radio" name="q7" value="evet"> Evet</label>
+        <label style="margin-left:16px;"><input type="radio" name="q7" value="hayir"> Hayır</label>
+      </li>
+      <li style="margin-bottom:18px;">Kıyafetlerinizi ikinci el olarak satın alıyor musunuz?<br>
+        <label><input type="radio" name="q8" value="evet"> Evet</label>
+        <label style="margin-left:16px;"><input type="radio" name="q8" value="hayir"> Hayır</label>
+      </li>
+      <li style="margin-bottom:18px;">Tekstil ürünlerinde marka yerine sürdürülebilirliği önemsiyor musunuz?<br>
+        <label><input type="radio" name="q9" value="evet"> Evet</label>
+        <label style="margin-left:16px;"><input type="radio" name="q9" value="hayir"> Hayır</label>
+      </li>
+      <li style="margin-bottom:18px;">Aileniz veya çevrenizle tekstil tasarrufu hakkında konuşuyor musunuz?<br>
+        <label><input type="radio" name="q10" value="evet"> Evet</label>
+        <label style="margin-left:16px;"><input type="radio" name="q10" value="hayir"> Hayır</label>
+      </li>
+    </ol>
+    <button type="submit" style="background:#e75480; color:#fff; border:none; padding:12px 28px; border-radius:8px; font-size:1.08em; cursor:pointer; font-weight:600; box-shadow:0 2px 8px rgba(0,0,0,0.07); transition:background 0.2s;">Anketi Gönder</button>
+  </form>
+</section>
+    <section style="background:#fff; border-radius:18px; box-shadow:0 4px 24px rgba(231,84,128,0.07); margin:40px 0; padding:36px 24px;">
+      <h2>Ekibimiz</h2>
+      <p style="text-align:center; color:#b88c9e; font-size:1.15em; margin-bottom:32px;">Sürdürülebilirlik ve inovasyon için bir araya gelen uzman kadromuz.</p>
+      <div class="team-grid">
+        <div class="team-member">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Ayşe Demir">
+          <h3>Ayşe Demir</h3>
+          <div>Genel Müdür</div>
+        </div>
+        <div class="team-member">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Mehmet Kaya">
+          <h3>Mehmet Kaya</h3>
+          <div>Operasyon Direktörü</div>
+        </div>
+        <div class="team-member">
+          <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Elif Yılmaz">
+          <h3>Elif Yılmaz</h3>
+          <div>Proje Yöneticisi</div>
+        </div>
+        <div class="team-member">
+          <img src="https://randomuser.me/api/portraits/men/77.jpg" alt="Ali Çelik">
+          <h3>Ali Çelik</h3>
+          <div>Teknoloji Uzmanı</div>
+        </div>
+        <div class="team-member">
+          <img src="https://randomuser.me/api/portraits/women/21.jpg" alt="Zeynep Aksoy">
+          <h3>Zeynep Aksoy</h3>
+          <div>İletişim Sorumlusu</div>
+        </div>
+        <div class="team-member">
+          <img src="https://randomuser.me/api/portraits/men/12.jpg" alt="Kerem Şahin">
+          <h3>Kerem Şahin</h3>
+          <div>Ar-Ge Uzmanı</div>
+        </div>
+      </div>
+    </section>
+    <section style="background:#fff0f6; border-radius:18px; box-shadow:0 4px 24px rgba(231,84,128,0.07); margin:40px 0; padding:36px 24px;">
+      <h2>Sık Sorulan Sorular</h2>
+      <div class="faq-list" style="max-width:700px; margin:0 auto;">
+        <div>
+          <strong>S: Ürünleriniz gerçekten %100 geri dönüştürülmüş mü?</strong><br>
+          C: Evet, tüm ürünlerimiz tamamen tekstil atıklarından üretilmektedir ve uluslararası sertifikalara sahiptir.
+        </div>
+        <div>
+          <strong>S: Atıklarımı size nasıl gönderebilirim?</strong><br>
+          C: Web sitemizden başvuru formunu doldurabilir, ücretsiz kargo ile atıklarınızı gönderebilirsiniz.
+        </div>
+        <div>
+          <strong>S: Kimyasal kullanıyor musunuz?</strong><br>
+          C: Hayır, üretimimizde kimyasal kullanılmaz; tamamen mekanik ve çevre dostu yöntemler tercih edilir.
+        </div>
+        <div>
+          <strong>S: Ürünlerinizin kalitesi nasıldır?</strong><br>
+          C: Yüksek kalite standartlarında, dayanıklı ve uzun ömürlü ürünler sunuyoruz.
+        </div>
+        <div>
+          <strong>S: Şirketiniz hangi ödülleri aldı?</strong><br>
+          C: Sürdürülebilirlik ve inovasyon alanında ulusal ve uluslararası birçok ödülümüz bulunmaktadır.
+        </div>
+        <div>
+          <strong>S: Nasıl gönüllü olabilirim?</strong><br>
+          C: Gönüllü programımıza başvuru formu ile katılabilir, projelerimizde aktif rol alabilirsiniz.
+        </div>
+      </div>
+    </section>
+    <section style="background:#fff; border-radius:18px; box-shadow:0 4px 24px rgba(231,84,128,0.07); margin:40px 0 0 0; padding:36px 24px;">
+      <h2>Bize Ulaşın</h2>
+      <div class="contact-flex">
+        <div>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12036.91421756744!2d28.978358!3d41.008238!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14caa3e1b1b1b1b1%3A0x1b1b1b1b1b1b1b1b!2sTekstil%20Vadisi!5e0!3m2!1str!2str!4v1630000000000!5m2!1str!2str"
+            width="320" height="220"
+            style="border-radius:12px; border:0; box-shadow:0 2px 8px #f48fb1;"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="contact-info">
+          <h3>Adres</h3>
+          <p>Atıktan Sanata A.Ş.<br>İstanbul Tekstil Vadisi<br>info@atikdansanata.com<br>+90 212 123 45 67</p>
+        </div>
+      </div>
+      <footer style="margin-top:40px; text-align:center; color:#e75480; font-size:1.1em; padding:24px 0 10px 0;">
+        &copy; 2025 Atıktan Sanata A.Ş. | Tüm hakları saklıdır.
+      </footer>
+    </section>
+    <section style="background:#fff0f6; border-radius:18px; box-shadow:0 4px 24px rgba(231,84,128,0.07); margin:40px 0; padding:36px 24px; display:flex; flex-wrap:wrap; gap:36px; justify-content:center; align-items:flex-start;">
+      <div style="background:#fff; border-radius:16px; box-shadow:0 2px 12px #f48fb1; padding:28px 20px; max-width:370px; flex:1;">
+        <h2 style="color:#e75480; text-align:center; font-family:'Montserrat',sans-serif;">Sorununu Bizimle Paylaş</h2>
+        <form>
+          <textarea placeholder="Sorunuzu veya önerinizi yazın..." style="width:100%; min-height:90px; border-radius:8px; border:1px solid #e75480; padding:12px; font-size:1.05em; margin-bottom:18px; resize:vertical;"></textarea>
+          <button type="submit" style="background:#e75480; color:#fff; border:none; padding:12px 28px; border-radius:8px; font-size:1.08em; cursor:pointer; font-weight:600; box-shadow:0 2px 8px rgba(0,0,0,0.07); transition:background 0.2s;">Gönder</button>
+        </form>
+      </div>
+      <div style="background:#fff; border-radius:16px; box-shadow:0 2px 12px #f48fb1; padding:28px 20px; max-width:320px; flex:1; text-align:center;">
+        <img src="https://randomuser.me/api/portraits/men/51.jpg" alt="Müşteri Temsilcisi" style="width:100px; height:100px; border-radius:50%; object-fit:cover; margin-bottom:10px; box-shadow:0 2px 8px #f48fb1;">
+        <div style="font-weight:bold; color:#e75480; font-size:1.15em;">Burak Yıldız</div>
+        <div style="font-size:1em; color:#a86e7a;">Müşteri Temsilcisi</div>
+        <p style="font-size:1em; color:#b88c9e; margin-top:10px;">Size yardımcı olmak için buradayım! Sorularınızı bekliyorum.</p>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
